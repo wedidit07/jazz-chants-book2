@@ -1254,6 +1254,1326 @@ window.JAZZ_DATA = {
           }
         ]
       }
+    },
+    {
+      "id": "im-thinking-about-tomorrow",
+      "kind": "SONG",
+      "badge": "SONG 27",
+      "title": "I'm Thinking About Tomorrow",
+      "topic": "질문하는 말 · What / Where / When / How long / How much",
+      "page": "Book 2 · p.24–27",
+      "accent": "#7C3AED",
+      "audio": "assets/audio/im-thinking-about-tomorrow.mp3",
+      "look": "assets/img/look-im-thinking-about-tomorrow.webp",
+      "lookAlt": "I'm Thinking About Tomorrow 활동지: START HERE 표시가 있는 마을 지도와 'What are five things you saw on your trip?' 질문",
+      "lookCaption": "그림을 보며 노래 내용을 떠올려요",
+      "singCaption": "가사를 보며 신나게 노래해요",
+      "words": [
+        {
+          "imgs": [
+            "assets/img/chip-im-thinking-about-tomorrow-1.webp"
+          ],
+          "label": "tomorrow"
+        },
+        {
+          "imgs": [
+            "assets/img/chip-im-thinking-about-tomorrow-2.webp"
+          ],
+          "label": "a quarter to nine"
+        },
+        {
+          "imgs": [
+            "assets/img/chip-im-thinking-about-tomorrow-3.webp"
+          ],
+          "label": "dollars and dimes"
+        }
+      ],
+      "lyrics": [
+        {
+          "text": "What? What?"
+        },
+        {
+          "text": "What are you doing?"
+        },
+        {
+          "text": "What are you doing now?"
+        },
+        {
+          "text": "Thinking, I'm thinking,"
+        },
+        {
+          "text": "Thinking, I'm thinking,",
+          "gapAfter": true
+        },
+        {
+          "text": "What are you thinking about?"
+        },
+        {
+          "text": "I'm thinking about tomorrow, tomorrow, tomorrow."
+        },
+        {
+          "text": "I'm going to take a trip tomorrow."
+        },
+        {
+          "text": "It's going to be a beautiful day,",
+          "gapAfter": true
+        },
+        {
+          "text": "Where? Where?"
+        },
+        {
+          "text": "Where are you going?"
+        },
+        {
+          "text": "Where? Where?"
+        },
+        {
+          "text": "Where are you going?"
+        },
+        {
+          "text": "I'm going to see a friend of mine.",
+          "gapAfter": true
+        },
+        {
+          "text": "When? When?"
+        },
+        {
+          "text": "When are you leaving?"
+        },
+        {
+          "text": "I'm leaving at a quarter to nine,",
+          "gapAfter": true
+        },
+        {
+          "text": "How long does it take to get there, to get there, to get there?"
+        },
+        {
+          "text": "How long does it take to get there?"
+        },
+        {
+          "text": "A long, long time."
+        },
+        {
+          "text": "It takes 14 years, 7 months, 13 hours and a minute and a half."
+        },
+        {
+          "text": "14 years, 7 months, 13 hours and a minute and a half.",
+          "gapAfter": true
+        },
+        {
+          "text": "How long does it take to get there?"
+        },
+        {
+          "text": "A long, long time.",
+          "gapAfter": true
+        },
+        {
+          "text": "How much does it cost to get there?"
+        },
+        {
+          "text": "How much does it cost to get there?"
+        },
+        {
+          "text": "It costs a lot, it costs a lot."
+        },
+        {
+          "text": "It costs 14 dollars, 7 dimes, 13 nickels and a penny."
+        },
+        {
+          "text": "14 dollars, 7 dimes, 13 nickels and a penny."
+        }
+      ],
+      "sentences": [
+        "What are you doing?",
+        "Where are you going?",
+        "When are you leaving?"
+      ],
+      "sentenceAudio": [
+        "assets/audio/sent_im_thinking_about_tomorrow_1.mp3",
+        "assets/audio/sent_im_thinking_about_tomorrow_2.mp3",
+        "assets/audio/sent_im_thinking_about_tomorrow_3.mp3"
+      ],
+      "grammar": {
+        "title": "What · Where · When · How long · How much",
+        "lines": [
+          "What 무엇 · Where 어디 · When 언제",
+          "How long 얼마나 오래 · How much 얼마",
+          "going to → gonna"
+        ]
+      },
+      "doIt": {
+        "type": "cards",
+        "cards": [
+          {
+            "kind": "match",
+            "id": "wh-match",
+            "title": "Read & Match · 질문하는 말",
+            "hint": "질문하는 말과 뜻을 차례대로 눌러 이어요.",
+            "pairs": [
+              {
+                "left": "What",
+                "right": "무엇"
+              },
+              {
+                "left": "Where",
+                "right": "어디"
+              },
+              {
+                "left": "When",
+                "right": "언제"
+              },
+              {
+                "left": "Who",
+                "right": "누구"
+              },
+              {
+                "left": "How long",
+                "right": "얼마나 오래"
+              },
+              {
+                "left": "How much",
+                "right": "얼마"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "id": "wh-quiz",
+            "title": "What? Where? When?",
+            "hint": "알맞은 의문사를 골라 보세요.",
+            "questions": [
+              {
+                "q": "___ are you doing?",
+                "opts": [
+                  "What",
+                  "Where",
+                  "When"
+                ],
+                "answer": "What"
+              },
+              {
+                "q": "___ are you going?",
+                "opts": [
+                  "What",
+                  "Where",
+                  "When"
+                ],
+                "answer": "Where"
+              },
+              {
+                "q": "___ are you leaving? (언제 떠니?)",
+                "opts": [
+                  "When",
+                  "Where",
+                  "What"
+                ],
+                "answer": "When"
+              },
+              {
+                "q": "going to → 줄여서?",
+                "opts": [
+                  "gonna",
+                  "wanna"
+                ],
+                "answer": "gonna"
+              },
+              {
+                "q": "It ___ 14 dollars. (비용은 14달러)",
+                "opts": [
+                  "costs",
+                  "takes"
+                ],
+                "answer": "costs"
+              }
+            ]
+          },
+          {
+            "kind": "trace",
+            "id": "draw",
+            "title": "Let's Draw! 따라 쓰기",
+            "hint": "오늘의 문장을 골라 따라 쓰고 내일 가고 싶은 곳도 그려 보세요.",
+            "words": [
+              "What are you doing?",
+              "Where are you going?",
+              "When are you leaving?"
+            ],
+            "free": "자유 그리기"
+          }
+        ]
+      }
+    },
+    {
+      "id": "i-like-my-friends",
+      "kind": "CHANT",
+      "badge": "CHANT 28",
+      "title": "I Like My Friends",
+      "topic": "같은 생각 · So do I. / Neither do I.",
+      "page": "Book 2 · p.28–31",
+      "accent": "#0891B2",
+      "audio": "assets/audio/i-like-my-friends.mp3",
+      "look": "assets/img/look-i-like-my-friends.webp",
+      "lookAlt": "I Like My Friends 활동지: 'Make your own valentine.' 발렌타인 카드와 리본(From, To, Be Mine) 그림",
+      "lookCaption": "그림을 보며 노래 내용을 떠올려요",
+      "singCaption": "가사를 보며 신나게 노래해요",
+      "words": [
+        {
+          "imgs": [
+            "assets/img/chip-i-like-my-friends-1.webp"
+          ],
+          "label": "I like my friends."
+        },
+        {
+          "imgs": [
+            "assets/img/chip-i-like-my-friends-2.webp",
+            "assets/img/chip-i-like-my-friends-3.webp"
+          ],
+          "label": "So do I."
+        },
+        {
+          "imgs": [
+            "assets/img/chip-i-like-my-friends-4.webp"
+          ],
+          "label": "I don't like my socks."
+        }
+      ],
+      "lyrics": [
+        {
+          "text": "I like my friends."
+        },
+        {
+          "text": "So do I.",
+          "echo": true
+        },
+        {
+          "text": "I like my old friends,"
+        },
+        {
+          "text": "So do I.",
+          "echo": true
+        },
+        {
+          "text": "I like my new friends."
+        },
+        {
+          "text": "So do I,",
+          "echo": true
+        },
+        {
+          "text": "I'm happy today."
+        },
+        {
+          "text": "So am I,",
+          "echo": true,
+          "gapAfter": true
+        },
+        {
+          "text": "I don't like my friends,"
+        },
+        {
+          "text": "Neither do I,",
+          "echo": true
+        },
+        {
+          "text": "I don't like my old friends."
+        },
+        {
+          "text": "Neither do I.",
+          "echo": true
+        },
+        {
+          "text": "I don't like my new friends."
+        },
+        {
+          "text": "Neither do I.",
+          "echo": true
+        },
+        {
+          "text": "I'm not happy today."
+        },
+        {
+          "text": "Neither am I.",
+          "echo": true,
+          "gapAfter": true
+        },
+        {
+          "text": "I don't like my socks,"
+        },
+        {
+          "text": "I don't either.",
+          "echo": true
+        },
+        {
+          "text": "I don't like my books,"
+        },
+        {
+          "text": "I don't either.",
+          "echo": true
+        },
+        {
+          "text": "I don't like my shoes,"
+        },
+        {
+          "text": "I don't either.",
+          "echo": true
+        },
+        {
+          "text": "I'm not happy today."
+        },
+        {
+          "text": "I'm not either.",
+          "echo": true,
+          "gapAfter": true
+        },
+        {
+          "text": "I like my clothes."
+        },
+        {
+          "text": "I do too.",
+          "echo": true
+        },
+        {
+          "text": "I like my old clothes,"
+        },
+        {
+          "text": "I do too.",
+          "echo": true
+        },
+        {
+          "text": "I like my new clothes."
+        },
+        {
+          "text": "I do too.",
+          "echo": true
+        },
+        {
+          "text": "I'm happy today."
+        },
+        {
+          "text": "I am too.",
+          "echo": true
+        }
+      ],
+      "sentences": [
+        "I like my friends.",
+        "So do I.",
+        "I don't like my socks.",
+        "Neither do I."
+      ],
+      "sentenceAudio": [
+        "assets/audio/sent_i_like_my_friends_1.mp3",
+        "assets/audio/sent_i_like_my_friends_2.mp3",
+        "assets/audio/sent_i_like_my_friends_3.mp3",
+        "assets/audio/sent_i_like_my_friends_4.mp3"
+      ],
+      "grammar": {
+        "title": "So do I. / Neither do I.",
+        "lines": [
+          "Me, too! 대신 이렇게도 말해요.",
+          "I like ~ → So do I.",
+          "I don't like ~ → Neither do I.",
+          "I'm happy → So am I."
+        ]
+      },
+      "doIt": {
+        "type": "cards",
+        "cards": [
+          {
+            "kind": "choice",
+            "id": "so-neither",
+            "title": "Read & Choose · 같은 생각이에요!",
+            "hint": "친구와 같은 생각이에요. 알맞은 대답을 골라 보세요.",
+            "questions": [
+              {
+                "q": "I like pizza.",
+                "opts": [
+                  "So do I.",
+                  "Neither do I."
+                ],
+                "answer": "So do I."
+              },
+              {
+                "q": "I don't like snakes.",
+                "opts": [
+                  "So do I.",
+                  "Neither do I."
+                ],
+                "answer": "Neither do I."
+              },
+              {
+                "q": "I like my friends.",
+                "opts": [
+                  "So do I.",
+                  "Neither do I."
+                ],
+                "answer": "So do I."
+              },
+              {
+                "q": "I don't like rain.",
+                "opts": [
+                  "So do I.",
+                  "Neither do I."
+                ],
+                "answer": "Neither do I."
+              },
+              {
+                "q": "I'm happy today.",
+                "opts": [
+                  "So am I.",
+                  "Neither am I."
+                ],
+                "answer": "So am I."
+              },
+              {
+                "q": "I'm not happy today.",
+                "opts": [
+                  "So am I.",
+                  "Neither am I."
+                ],
+                "answer": "Neither am I."
+              }
+            ]
+          },
+          {
+            "kind": "order",
+            "id": "order",
+            "title": "가사 순서 맞추기",
+            "hint": "노래 가사를 순서대로 눌러 보세요.",
+            "answer": [
+              "I like my friends.",
+              "So do I.",
+              "I don't like my socks.",
+              "Neither do I."
+            ]
+          },
+          {
+            "kind": "trace",
+            "id": "draw",
+            "title": "Let's Draw! 따라 쓰기",
+            "hint": "오늘의 문장을 골라 따라 쓰고 좋아하는 친구도 그려 보세요.",
+            "words": [
+              "I like my friends.",
+              "So do I.",
+              "I don't like my socks.",
+              "Neither do I."
+            ],
+            "free": "자유 그리기"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scaredy-cat",
+      "kind": "CHANT",
+      "badge": "CHANT 29",
+      "title": "Scaredy Cat",
+      "topic": "무서움 · I'm afraid of ~ / Turn on the lights!",
+      "page": "Book 2 · p.32–35",
+      "accent": "#5B4BDB",
+      "audio": "assets/audio/scaredy-cat.mp3",
+      "look": "assets/img/look-scaredy-cat.webp",
+      "lookAlt": "Scaredy Cat 활동지: 'WHAT ARE THEY SCARED OF?' 여러 동물과 무서워하는 아이 그림",
+      "lookCaption": "그림을 보며 노래 내용을 떠올려요",
+      "singCaption": "가사를 보며 신나게 노래해요",
+      "words": [
+        {
+          "imgs": [
+            "assets/img/chip-scaredy-cat-1.webp"
+          ],
+          "label": "I'm afraid of the dark."
+        },
+        {
+          "imgs": [
+            "assets/img/chip-scaredy-cat-2.webp"
+          ],
+          "label": "the dark"
+        },
+        {
+          "imgs": [
+            "assets/img/chip-scaredy-cat-3.webp"
+          ],
+          "label": "Turn on the lights!"
+        }
+      ],
+      "lyrics": [
+        {
+          "text": "I'm afraid of the dark."
+        },
+        {
+          "text": "Don't be silly.",
+          "echo": true
+        },
+        {
+          "text": "I'm afraid of the dark."
+        },
+        {
+          "text": "Don't be silly.",
+          "echo": true
+        },
+        {
+          "text": "I'm scared of the dark."
+        },
+        {
+          "text": "Don't be silly.",
+          "echo": true
+        },
+        {
+          "text": "Don't be silly.",
+          "echo": true
+        },
+        {
+          "text": "I'm afraid of the dark.",
+          "gapAfter": true
+        },
+        {
+          "text": "Turn on the lights!"
+        },
+        {
+          "text": "Don't be silly.",
+          "echo": true
+        },
+        {
+          "text": "Turn on the lights!"
+        },
+        {
+          "text": "Don't be silly.",
+          "echo": true
+        },
+        {
+          "text": "Turn on the lights!"
+        },
+        {
+          "text": "Don't be silly.",
+          "echo": true
+        },
+        {
+          "text": "Turn them on!"
+        },
+        {
+          "text": "Turn them off!",
+          "echo": true,
+          "gapAfter": true
+        },
+        {
+          "text": "Turn them on!"
+        },
+        {
+          "text": "Turn them off!",
+          "echo": true
+        },
+        {
+          "text": "Turn them on!"
+        },
+        {
+          "text": "Don't be silly.",
+          "echo": true
+        },
+        {
+          "text": "Don't be silly.",
+          "echo": true
+        },
+        {
+          "text": "I'm afraid of the dark.",
+          "gapAfter": true
+        },
+        {
+          "text": "I'm scared of the dark."
+        },
+        {
+          "text": "She's scared of the dark.",
+          "echo": true
+        },
+        {
+          "text": "Scaredy cat!",
+          "echo": true
+        },
+        {
+          "text": "Scaredy cat!",
+          "echo": true
+        },
+        {
+          "text": "I'm scared of the dark."
+        },
+        {
+          "text": "She's scared of the dark.",
+          "echo": true
+        },
+        {
+          "text": "Scaredy cat!",
+          "echo": true
+        },
+        {
+          "text": "Scaredy cat!",
+          "echo": true
+        },
+        {
+          "text": "Turn on the lights!"
+        },
+        {
+          "text": "Don't be silly.",
+          "echo": true
+        },
+        {
+          "text": "Scaredy cat!",
+          "echo": true
+        },
+        {
+          "text": "I'm afraid of the dark."
+        }
+      ],
+      "sentences": [
+        "I'm afraid of the dark.",
+        "Turn on the lights!"
+      ],
+      "sentenceAudio": [
+        "assets/audio/sent_scaredy_cat_1.mp3",
+        "assets/audio/sent_scaredy_cat_2.mp3"
+      ],
+      "grammar": {
+        "title": "I'm afraid of ~ · turn on ↔ turn off",
+        "lines": [
+          "I'm afraid of ~ = I'm scared of ~",
+          "(~가 무서워)",
+          "turn on 켜다 ↔ turn off 끄다"
+        ]
+      },
+      "doIt": {
+        "type": "cards",
+        "cards": [
+          {
+            "kind": "fill",
+            "id": "afraid-fill",
+            "title": "Read & Write · 문장 완성",
+            "hint": "보기에서 골라 문장을 완성해요. 1·2번은 afraid, scared 둘 다 맞아요!",
+            "bank": [
+              "afraid",
+              "scared",
+              "on",
+              "off"
+            ],
+            "items": [
+              {
+                "before": "I'm ",
+                "after": " of the dark.",
+                "answer": "afraid",
+                "answers": [
+                  "afraid",
+                  "scared"
+                ]
+              },
+              {
+                "before": "I'm ",
+                "after": " of snakes.",
+                "answer": "scared",
+                "answers": [
+                  "afraid",
+                  "scared"
+                ]
+              },
+              {
+                "before": "Turn ",
+                "after": " the lights!  (켜요)",
+                "answer": "on"
+              },
+              {
+                "before": "Turn ",
+                "after": " the lights!  (꺼요)",
+                "answer": "off"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "id": "scared-quiz",
+            "title": "turn on? turn off?",
+            "hint": "알맞은 말을 골라 보세요.",
+            "questions": [
+              {
+                "q": "I'm afraid of ~ = ?",
+                "opts": [
+                  "I'm scared of ~",
+                  "I'm happy with ~"
+                ],
+                "answer": "I'm scared of ~"
+              },
+              {
+                "q": "Turn ___ the lights! (켜요)",
+                "opts": [
+                  "on",
+                  "off"
+                ],
+                "answer": "on"
+              },
+              {
+                "q": "Turn ___ the lights! (꺼요)",
+                "opts": [
+                  "on",
+                  "off"
+                ],
+                "answer": "off"
+              },
+              {
+                "q": "Don't be silly. = ?",
+                "opts": [
+                  "별말 씀! (바보 같아!)",
+                  "조용히 해!"
+                ],
+                "answer": "별말 씀! (바보 같아!)"
+              },
+              {
+                "q": "Turn them on! 의 반대말은?",
+                "opts": [
+                  "Turn them off!",
+                  "Turn it on!"
+                ],
+                "answer": "Turn them off!"
+              }
+            ]
+          },
+          {
+            "kind": "trace",
+            "id": "draw",
+            "title": "Let's Draw! 따라 쓰기",
+            "hint": "오늘의 문장을 골라 따라 쓰고 무서운 것과 안심하게 하는 것도 그려 보세요.",
+            "words": [
+              "I'm afraid of the dark.",
+              "Turn on the lights!",
+              "Don't be silly."
+            ],
+            "free": "자유 그리기"
+          }
+        ]
+      }
+    },
+    {
+      "id": "wheres-jack",
+      "kind": "CHANT",
+      "badge": "CHANT 30",
+      "title": "Where's Jack?",
+      "topic": "대명사 · he / she / they",
+      "page": "Book 2 · p.36–39",
+      "accent": "#EA580C",
+      "audio": "assets/audio/wheres-jack.mp3",
+      "look": "assets/img/look-wheres-jack.webp",
+      "lookAlt": "Where's Jack? 활동지: Fourth Street·Main Street·Spring Street 거리 지도와 'Find Grandma's house' 미로 그림",
+      "lookCaption": "그림을 보며 노래 내용을 떠올려요",
+      "singCaption": "가사를 보며 신나게 노래해요",
+      "words": [
+        {
+          "imgs": [
+            "assets/img/chip-wheres-jack-1.webp"
+          ],
+          "label": "Where's Jack?"
+        },
+        {
+          "imgs": [
+            "assets/img/chip-wheres-jack-2.webp"
+          ],
+          "label": "He's not here."
+        },
+        {
+          "imgs": [
+            "assets/img/chip-wheres-jack-3.webp"
+          ],
+          "label": "asleep in the chair"
+        }
+      ],
+      "lyrics": [
+        {
+          "text": "Where's Jack?"
+        },
+        {
+          "text": "He's not here.",
+          "echo": true
+        },
+        {
+          "text": "Where did he go?"
+        },
+        {
+          "text": "I don't know.",
+          "echo": true
+        },
+        {
+          "text": "Where's Mary?"
+        },
+        {
+          "text": "She's not here.",
+          "echo": true
+        },
+        {
+          "text": "Where did she go?"
+        },
+        {
+          "text": "I don't know.",
+          "echo": true
+        },
+        {
+          "text": "Where are Sue and Bobby?"
+        },
+        {
+          "text": "They're not here.",
+          "echo": true
+        },
+        {
+          "text": "Where did they go?"
+        },
+        {
+          "text": "I don't know.",
+          "echo": true
+        },
+        {
+          "text": "Where's Mr. Brown?"
+        },
+        {
+          "text": "He's over there.",
+          "echo": true
+        },
+        {
+          "text": "Where?"
+        },
+        {
+          "text": "Over there,",
+          "echo": true
+        },
+        {
+          "text": "asleep in the chair.",
+          "echo": true
+        }
+      ],
+      "sentences": [
+        "Where's Jack?",
+        "He's not here.",
+        "Where did he go?"
+      ],
+      "sentenceAudio": [
+        "assets/audio/sent_wheres_jack_1.mp3",
+        "assets/audio/sent_wheres_jack_2.mp3",
+        "assets/audio/sent_wheres_jack_3.mp3"
+      ],
+      "grammar": {
+        "title": "he · she · they",
+        "lines": [
+          "이름을 반복하지 않고 바꿔 불러요.",
+          "Jack → he   Mary → she",
+          "Sue and Bobby → they"
+        ]
+      },
+      "doIt": {
+        "type": "cards",
+        "cards": [
+          {
+            "kind": "sort",
+            "id": "pronoun-sort",
+            "title": "Read & Write · he, she, they",
+            "hint": "이름 대신 바꿔 부를 말을 알맞은 칸을 눌러 골라 보세요.",
+            "columns": [
+              "he",
+              "she",
+              "they"
+            ],
+            "items": [
+              {
+                "label": "Jack",
+                "answer": "he"
+              },
+              {
+                "label": "Mary",
+                "answer": "she"
+              },
+              {
+                "label": "Sue and Bobby",
+                "answer": "they"
+              },
+              {
+                "label": "Mr. Brown",
+                "answer": "he"
+              },
+              {
+                "label": "Jenny",
+                "answer": "she"
+              },
+              {
+                "label": "my parents",
+                "answer": "they"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "id": "wheres-quiz",
+            "title": "Where's ___? Not here!",
+            "hint": "알맞은 말을 골라 보세요.",
+            "questions": [
+              {
+                "q": "Where's Jack? → ___ not here.",
+                "opts": [
+                  "He's",
+                  "She's",
+                  "They're"
+                ],
+                "answer": "He's"
+              },
+              {
+                "q": "Where's Mary? → ___ not here.",
+                "opts": [
+                  "She's",
+                  "He's",
+                  "They're"
+                ],
+                "answer": "She's"
+              },
+              {
+                "q": "Where are Sue and Bobby? → ___ not here.",
+                "opts": [
+                  "They're",
+                  "He's",
+                  "She's"
+                ],
+                "answer": "They're"
+              },
+              {
+                "q": "Where's Mr. Brown? → He's ___ there.",
+                "opts": [
+                  "over",
+                  "under",
+                  "in"
+                ],
+                "answer": "over"
+              },
+              {
+                "q": "Where did he ___? (어디로 갔어?)",
+                "opts": [
+                  "go",
+                  "goes",
+                  "went"
+                ],
+                "answer": "go"
+              }
+            ]
+          },
+          {
+            "kind": "trace",
+            "id": "draw",
+            "title": "Let's Draw! 따라 쓰기",
+            "hint": "오늘의 문장을 골라 따라 쓰고 잭이 어디 있는지도 그려 보세요.",
+            "words": [
+              "Where's Jack?",
+              "He's not here.",
+              "Where did he go?"
+            ],
+            "free": "자유 그리기"
+          }
+        ]
+      }
+    },
+    {
+      "id": "whos-knocking-at-the-door",
+      "kind": "SONG",
+      "badge": "SONG 31",
+      "title": "Who's Knocking at the Door?",
+      "topic": "누가 ~해? · Who's ~ing? / am · is · are",
+      "page": "Book 2 · p.40–43",
+      "accent": "#0F766E",
+      "audio": "assets/audio/whos-knocking-at-the-door.mp3",
+      "look": "assets/img/look-whos-knocking-at-the-door.webp",
+      "lookAlt": "Who's Knocking at the Door? 활동지: 'WHAT ARE THEY DOING?' 노래하고 웃고 우는 아이들 그림",
+      "lookCaption": "그림을 보며 노래 내용을 떠올려요",
+      "singCaption": "가사를 보며 신나게 노래해요",
+      "words": [
+        {
+          "imgs": [
+            "assets/img/chip-whos-knocking-at-the-door-1.webp"
+          ],
+          "label": "Knock, knock!"
+        },
+        {
+          "imgs": [
+            "assets/img/chip-whos-knocking-at-the-door-2.webp"
+          ],
+          "label": "singing"
+        },
+        {
+          "imgs": [
+            "assets/img/chip-whos-knocking-at-the-door-3.webp"
+          ],
+          "label": "laughing"
+        },
+        {
+          "imgs": [
+            "assets/img/chip-whos-knocking-at-the-door-4.webp"
+          ],
+          "label": "crying"
+        }
+      ],
+      "lyrics": [
+        {
+          "text": "Listen!"
+        },
+        {
+          "text": "What?"
+        },
+        {
+          "text": "Somebody's singing."
+        },
+        {
+          "text": "I hear somebody singing."
+        },
+        {
+          "text": "La, la, la, la, la.",
+          "echo": true
+        },
+        {
+          "text": "Listen!"
+        },
+        {
+          "text": "What?"
+        },
+        {
+          "text": "Somebody's laughing."
+        },
+        {
+          "text": "I hear somebody laughing."
+        },
+        {
+          "text": "Ha, ha, ha, ha, ha.",
+          "echo": true
+        },
+        {
+          "text": "Listen!"
+        },
+        {
+          "text": "What?"
+        },
+        {
+          "text": "Somebody's giggling."
+        },
+        {
+          "text": "I hear somebody giggling."
+        },
+        {
+          "text": "Hee, hee, hee, hee.",
+          "echo": true
+        },
+        {
+          "text": "Listen!"
+        },
+        {
+          "text": "What?"
+        },
+        {
+          "text": "Somebody's crying."
+        },
+        {
+          "text": "I hear somebody crying."
+        },
+        {
+          "text": "Boo-hoo, boo-hoo.",
+          "echo": true
+        },
+        {
+          "text": "Listen!"
+        },
+        {
+          "text": "What?",
+          "gapAfter": true
+        },
+        {
+          "text": "I hear somebody knocking."
+        },
+        {
+          "text": "Somebody's knocking at the door."
+        },
+        {
+          "text": "Knock, knock.",
+          "echo": true
+        },
+        {
+          "text": "Who's singing?"
+        },
+        {
+          "text": "She is."
+        },
+        {
+          "text": "Who's laughing?"
+        },
+        {
+          "text": "He is."
+        },
+        {
+          "text": "Who's giggling?"
+        },
+        {
+          "text": "I am."
+        },
+        {
+          "text": "Who's crying?"
+        },
+        {
+          "text": "They are."
+        },
+        {
+          "text": "I wonder who's knocking"
+        },
+        {
+          "text": "at the door?"
+        },
+        {
+          "text": "Knock, knock.",
+          "echo": true
+        },
+        {
+          "text": "Who's there?"
+        },
+        {
+          "text": "Knock, knock.",
+          "echo": true
+        },
+        {
+          "text": "Who's there?"
+        },
+        {
+          "text": "Knock, knock.",
+          "echo": true
+        },
+        {
+          "text": "Who's there?"
+        },
+        {
+          "text": "I wonder who's knocking"
+        },
+        {
+          "text": "at the door?"
+        }
+      ],
+      "sentences": [
+        "Somebody's singing.",
+        "Who's singing?",
+        "She is."
+      ],
+      "sentenceAudio": [
+        "assets/audio/sent_whos_knocking_at_the_door_1.mp3",
+        "assets/audio/sent_whos_knocking_at_the_door_2.mp3",
+        "assets/audio/sent_whos_knocking_at_the_door_3.mp3"
+      ],
+      "grammar": {
+        "title": "Who's ~ing? · am / is / are",
+        "lines": [
+          "Who's ~ing? = 누가 ~하고 있어?",
+          "대답: He is. / She is. / I am. / They are.",
+          "(주인공에 맞는 짝꿍 be동사)"
+        ]
+      },
+      "doIt": {
+        "type": "cards",
+        "cards": [
+          {
+            "kind": "fill",
+            "id": "be-fill",
+            "title": "Read & Write · am, is, are",
+            "hint": "주인공에 알맞은 am, is, are를 써요. 보기는 여러 번 써도 좋아요.",
+            "bank": [
+              "am",
+              "is",
+              "are"
+            ],
+            "items": [
+              {
+                "before": "I ",
+                "after": " singing.",
+                "answer": "am"
+              },
+              {
+                "before": "He ",
+                "after": " laughing.",
+                "answer": "is"
+              },
+              {
+                "before": "She ",
+                "after": " crying.",
+                "answer": "is"
+              },
+              {
+                "before": "They ",
+                "after": " playing.",
+                "answer": "are"
+              },
+              {
+                "before": "You ",
+                "after": " dancing.",
+                "answer": "are"
+              },
+              {
+                "before": "We ",
+                "after": " reading.",
+                "answer": "are"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "id": "who-quiz",
+            "title": "Who's singing?",
+            "hint": "알맞은 말을 골라 보세요.",
+            "questions": [
+              {
+                "q": "Who's ~ing? = ?",
+                "opts": [
+                  "누가 ~하고 있어?",
+                  "누구야?"
+                ],
+                "answer": "누가 ~하고 있어?"
+              },
+              {
+                "q": "Who's singing? → ___ is. (그녀)",
+                "opts": [
+                  "She",
+                  "He",
+                  "They"
+                ],
+                "answer": "She"
+              },
+              {
+                "q": "He is laughing. → 주인공은?",
+                "opts": [
+                  "남자 한 명",
+                  "여자 한 명",
+                  "여러 명"
+                ],
+                "answer": "남자 한 명"
+              },
+              {
+                "q": "They ___ playing.",
+                "opts": [
+                  "are",
+                  "is",
+                  "am"
+                ],
+                "answer": "are"
+              },
+              {
+                "q": "I ___ singing.",
+                "opts": [
+                  "am",
+                  "is",
+                  "are"
+                ],
+                "answer": "am"
+              }
+            ]
+          },
+          {
+            "kind": "trace",
+            "id": "draw",
+            "title": "Let's Draw! 따라 쓰기",
+            "hint": "오늘의 문장을 골라 따라 쓰고 노래하는 친구도 그려 보세요.",
+            "words": [
+              "Somebody's singing.",
+              "Who's singing?",
+              "She is."
+            ],
+            "free": "자유 그리기"
+          }
+        ]
+      }
     }
   ]
 };
