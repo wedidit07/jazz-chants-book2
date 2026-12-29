@@ -3774,6 +3774,1282 @@ window.JAZZ_DATA = {
           }
         ]
       }
+    },
+    {
+      "id": "what-are-you-going-to-do-when-youre-twenty-two",
+      "kind": "CHANT",
+      "badge": "CHANT 37",
+      "title": "What Are You Going to Do When You're Twenty-Two?",
+      "topic": "미래 · be going to / I might ~",
+      "page": "Book 2 · p.64–67",
+      "accent": "#4338CA",
+      "audio": "assets/audio/what-are-you-going-to-do-when-youre-twenty-two.mp3",
+      "look": "assets/img/look-what-are-you-going-to-do-when-youre-twenty-two.webp",
+      "lookAlt": "What Are You Going to Do When You're Twenty-Two? 활동지: 생일 케이크와 알파벳 퍼즐, 숫자·요일 순서 문제",
+      "lookCaption": "그림을 보며 노래 내용을 떠올려요",
+      "singCaption": "가사를 보며 신나게 노래해요",
+      "words": [
+        {
+          "imgs": [
+            "assets/img/chip-what-are-you-going-to-do-when-youre-twenty-two-1.webp"
+          ],
+          "label": "twenty-two"
+        },
+        {
+          "imgs": [
+            "assets/img/chip-what-are-you-going-to-do-when-youre-twenty-two-2.webp"
+          ],
+          "label": "climb a mountain"
+        },
+        {
+          "imgs": [
+            "assets/img/chip-what-are-you-going-to-do-when-youre-twenty-two-3.webp"
+          ],
+          "label": "go to France"
+        },
+        {
+          "imgs": [
+            "assets/img/chip-what-are-you-going-to-do-when-youre-twenty-two-4.webp"
+          ],
+          "label": "write a story"
+        }
+      ],
+      "lyrics": [
+        {
+          "text": "What are you going to do when you're twenty-two?",
+          "gapAfter": true
+        },
+        {
+          "text": "I haven't decided.",
+          "echo": true
+        },
+        {
+          "text": "What about you?",
+          "echo": true,
+          "gapAfter": true
+        },
+        {
+          "text": "I might climb a mountain."
+        },
+        {
+          "text": "I might go to France."
+        },
+        {
+          "text": "I might write a story."
+        },
+        {
+          "text": "I might learn to dance,",
+          "gapAfter": true
+        },
+        {
+          "text": "Where are you going to be when you're twenty-three?",
+          "gapAfter": true
+        },
+        {
+          "text": "I might be in Paris,",
+          "echo": true
+        },
+        {
+          "text": "I might be in Rome.",
+          "echo": true
+        },
+        {
+          "text": "I might be in Turkey.",
+          "echo": true
+        },
+        {
+          "text": "I might be home.",
+          "echo": true,
+          "gapAfter": true
+        },
+        {
+          "text": "What are you going to be when you're ninety-three?",
+          "gapAfter": true
+        },
+        {
+          "text": "I'm going to be old",
+          "echo": true
+        },
+        {
+          "text": "when I'm ninety-three.",
+          "echo": true,
+          "gapAfter": true
+        },
+        {
+          "text": "What are you going to do when you're one hundred and two?",
+          "gapAfter": true
+        },
+        {
+          "text": "I haven't decided.",
+          "echo": true
+        },
+        {
+          "text": "What about you?",
+          "echo": true
+        }
+      ],
+      "sentences": [
+        "What are you going to do when you're twenty-two?",
+        "I haven't decided."
+      ],
+      "sentenceAudio": [
+        "assets/audio/sent_what_are_you_going_to_do_when_youre_twenty_two_1.mp3",
+        "assets/audio/sent_what_are_you_going_to_do_when_youre_twenty_two_2.mp3"
+      ],
+      "grammar": {
+        "title": "be going to ~ · I might ~",
+        "lines": [
+          "be going to ~ = ~할 거야",
+          "I might ~ = ~할지도 몰라",
+          "I haven't decided. = 아직 안 정했어."
+        ]
+      },
+      "doIt": {
+        "type": "cards",
+        "cards": [
+          {
+            "kind": "fill",
+            "id": "future-fill",
+            "title": "Read & Write · 알맞은 동작 고르기",
+            "hint": "보기에서 알맞은 동작을 골라 써요.",
+            "bank": [
+              "climb",
+              "go",
+              "write",
+              "read",
+              "learn",
+              "play"
+            ],
+            "items": [
+              {
+                "before": "",
+                "after": " a mountain",
+                "answer": "climb"
+              },
+              {
+                "before": "",
+                "after": " to France",
+                "answer": "go"
+              },
+              {
+                "before": "",
+                "after": " a story",
+                "answer": "write"
+              },
+              {
+                "before": "",
+                "after": " a book",
+                "answer": "read"
+              },
+              {
+                "before": "",
+                "after": " English",
+                "answer": "learn"
+              },
+              {
+                "before": "",
+                "after": " the guitar",
+                "answer": "play"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "id": "going-quiz",
+            "title": "I'm going to ~ / I might ~",
+            "hint": "알맞은 말을 골라 보세요.",
+            "questions": [
+              {
+                "q": "be going to ~ = ?",
+                "opts": [
+                  "~할 거야",
+                  "~할지도 몰라"
+                ],
+                "answer": "~할 거야"
+              },
+              {
+                "q": "I might ~ = ?",
+                "opts": [
+                  "~할지도 몰라",
+                  "~할 거야"
+                ],
+                "answer": "~할지도 몰라"
+              },
+              {
+                "q": "I haven't decided. = ?",
+                "opts": [
+                  "아직 안 정했어.",
+                  "벌써 정했어."
+                ],
+                "answer": "아직 안 정했어."
+              },
+              {
+                "q": "What are you going to do when you're ___? (스물둘)",
+                "opts": [
+                  "twenty-two",
+                  "twenty",
+                  "twelve"
+                ],
+                "answer": "twenty-two"
+              },
+              {
+                "q": "I might ___ a mountain.",
+                "opts": [
+                  "climb",
+                  "go",
+                  "write"
+                ],
+                "answer": "climb"
+              }
+            ]
+          },
+          {
+            "kind": "trace",
+            "id": "draw",
+            "title": "Let's Draw! 따라 쓰기",
+            "hint": "오늘의 문장을 골라 따라 쓰고 미래의 나도 그려 보세요.",
+            "words": [
+              "What are you going to do when you're twenty-two?",
+              "I haven't decided.",
+              "I might climb a mountain."
+            ],
+            "free": "자유 그리기"
+          }
+        ]
+      }
+    },
+    {
+      "id": "polka-dot-pajamas",
+      "kind": "CHANT",
+      "badge": "CHANT 38",
+      "title": "Polka Dot Pajamas",
+      "topic": "아침 일과 · 과거형 woke / brushed / had",
+      "page": "Book 2 · p.68–71",
+      "accent": "#DB2777",
+      "audio": "assets/audio/polka-dot-pajamas.mp3",
+      "look": "assets/img/look-polka-dot-pajamas.webp",
+      "lookAlt": "Polka Dot Pajamas 활동지: 무늬 잠옷 네 벌 그림",
+      "lookCaption": "그림을 보며 노래 내용을 떠올려요",
+      "singCaption": "가사를 보며 신나게 노래해요",
+      "words": [
+        {
+          "imgs": [
+            "assets/img/chip-polka-dot-pajamas-1.webp"
+          ],
+          "label": "I woke up early."
+        },
+        {
+          "imgs": [
+            "assets/img/chip-polka-dot-pajamas-2.webp"
+          ],
+          "label": "polka dot pajamas"
+        },
+        {
+          "imgs": [
+            "assets/img/chip-polka-dot-pajamas-3.webp"
+          ],
+          "label": "brushed my teeth"
+        },
+        {
+          "imgs": [
+            "assets/img/chip-polka-dot-pajamas-4.webp"
+          ],
+          "label": "fed the cat"
+        }
+      ],
+      "lyrics": [
+        {
+          "text": "I woke up early,"
+        },
+        {
+          "text": "early in the morning",
+          "echo": true
+        },
+        {
+          "text": "Got out of bed,"
+        },
+        {
+          "text": "comfortable bed",
+          "echo": true
+        },
+        {
+          "text": "Jumped on the pillow,"
+        },
+        {
+          "text": "soft pillow",
+          "echo": true
+        },
+        {
+          "text": "Stood on my head,"
+        },
+        {
+          "text": "hard head",
+          "echo": true
+        },
+        {
+          "text": "Took off my pajamas,"
+        },
+        {
+          "text": "polka dot pajamas",
+          "echo": true
+        },
+        {
+          "text": "Put on my clothes,"
+        },
+        {
+          "text": "beautiful clothes",
+          "echo": true
+        },
+        {
+          "text": "Brushed my teeth,"
+        },
+        {
+          "text": "nice white teeth",
+          "echo": true
+        },
+        {
+          "text": "Blew my nose,"
+        },
+        {
+          "text": "tiny little nose",
+          "echo": true
+        },
+        {
+          "text": "Had my breakfast,"
+        },
+        {
+          "text": "great big breakfast.",
+          "echo": true,
+          "gapAfter": true
+        },
+        {
+          "text": "Fed the cat,"
+        },
+        {
+          "text": "fat cat",
+          "echo": true
+        },
+        {
+          "text": "Went back to my room,"
+        },
+        {
+          "text": "nice little room",
+          "echo": true
+        },
+        {
+          "text": "Opened the door,"
+        },
+        {
+          "text": "great big door",
+          "echo": true
+        },
+        {
+          "text": "Saw my pajamas,"
+        },
+        {
+          "text": "polka dot pajamas",
+          "echo": true
+        },
+        {
+          "text": "On the floor,"
+        },
+        {
+          "text": "polka dot pajamas",
+          "echo": true
+        },
+        {
+          "text": "Picked them up,"
+        },
+        {
+          "text": "polka dot pajamas",
+          "echo": true
+        },
+        {
+          "text": "Put them in a drawer,"
+        },
+        {
+          "text": "polka dot pajamas",
+          "echo": true
+        },
+        {
+          "text": "Picked up my books,"
+        },
+        {
+          "text": "three or four",
+          "echo": true
+        },
+        {
+          "text": "Said goodbye to Mama,"
+        },
+        {
+          "text": "And ran out the door."
+        }
+      ],
+      "sentences": [
+        "I woke up early.",
+        "I brushed my teeth.",
+        "I had my breakfast."
+      ],
+      "sentenceAudio": [
+        "assets/audio/sent_polka_dot_pajamas_1.mp3",
+        "assets/audio/sent_polka_dot_pajamas_2.mp3",
+        "assets/audio/sent_polka_dot_pajamas_3.mp3"
+      ],
+      "grammar": {
+        "title": "아침 일과 과거형 (woke up · brushed · had)",
+        "lines": [
+          "이미 한 일은 과거형으로!",
+          "wake up → woke up",
+          "brush → brushed · have → had / eat → ate",
+          "(그림만 보고 문장 말하기)"
+        ]
+      },
+      "doIt": {
+        "type": "cards",
+        "cards": [
+          {
+            "kind": "match",
+            "id": "morning-match",
+            "title": "Read & Match · 아침에 한 일",
+            "hint": "아침에 한 일을 나타내는 과거형을 차례대로 눌러 이어요.",
+            "pairs": [
+              {
+                "left": "wake up",
+                "right": "woke up"
+              },
+              {
+                "left": "brush",
+                "right": "brushed"
+              },
+              {
+                "left": "have",
+                "right": "had"
+              },
+              {
+                "left": "feed",
+                "right": "fed"
+              },
+              {
+                "left": "wash",
+                "right": "washed"
+              },
+              {
+                "left": "get dressed",
+                "right": "got dressed"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "id": "morning-quiz",
+            "title": "I woke up early.",
+            "hint": "알맞은 말을 골라 보세요.",
+            "questions": [
+              {
+                "q": "wake up → ? (과거형)",
+                "opts": [
+                  "woke up",
+                  "waked up",
+                  "waken up"
+                ],
+                "answer": "woke up"
+              },
+              {
+                "q": "brush → ? (과거형)",
+                "opts": [
+                  "brushed",
+                  "brushd",
+                  "brusht"
+                ],
+                "answer": "brushed"
+              },
+              {
+                "q": "have → ? (과거형)",
+                "opts": [
+                  "had",
+                  "haved",
+                  "has"
+                ],
+                "answer": "had"
+              },
+              {
+                "q": "eat → ? (과거형)",
+                "opts": [
+                  "ate",
+                  "eated",
+                  "eat"
+                ],
+                "answer": "ate"
+              },
+              {
+                "q": "I ___ my teeth. (양치했어요)",
+                "opts": [
+                  "brushed",
+                  "woke",
+                  "fed"
+                ],
+                "answer": "brushed"
+              }
+            ]
+          },
+          {
+            "kind": "trace",
+            "id": "draw",
+            "title": "Let's Draw! 따라 쓰기",
+            "hint": "오늘의 문장을 골라 따라 쓰고 나의 아침 순서도 그려 보세요.",
+            "words": [
+              "I woke up early.",
+              "I brushed my teeth.",
+              "I had my breakfast."
+            ],
+            "free": "자유 그리기"
+          }
+        ]
+      }
+    },
+    {
+      "id": "four-short-poems",
+      "kind": "CHANT",
+      "badge": "CHANT 39",
+      "title": "Four Short Poems",
+      "topic": "좋아함과 싫어함 · love / hate",
+      "page": "Book 2 · p.72–75",
+      "accent": "#65A30D",
+      "audio": "assets/audio/four-short-poems.mp3",
+      "look": "assets/img/look-four-short-poems.webp",
+      "lookAlt": "Four Short Poems 활동지: 소파 위에 누운 살찐 고양이와 꽃 테두리 시 'My Fat Cat'",
+      "lookCaption": "그림을 보며 노래 내용을 떠올려요",
+      "singCaption": "가사를 보며 신나게 노래해요",
+      "words": [
+        {
+          "imgs": [
+            "assets/img/chip-four-short-poems-1.webp"
+          ],
+          "label": "My Fat Cat"
+        },
+        {
+          "imgs": [
+            "assets/img/chip-four-short-poems-2.webp"
+          ],
+          "label": "I Hate the Dentist"
+        },
+        {
+          "imgs": [
+            "assets/img/chip-four-short-poems-3.webp"
+          ],
+          "label": "I love tea."
+        },
+        {
+          "imgs": [
+            "assets/img/chip-four-short-poems-4.webp"
+          ],
+          "label": "Cats Love to Sleep"
+        }
+      ],
+      "lyrics": [
+        {
+          "text": "My Brother Broke Our TV Set",
+          "gapAfter": true
+        },
+        {
+          "text": "My brother broke our TV set."
+        },
+        {
+          "text": "My sister cracked a dish."
+        },
+        {
+          "text": "My father wrecked our brand-new car."
+        },
+        {
+          "text": "Our housecat ate my fish.",
+          "gapAfter": true
+        },
+        {
+          "text": "I Hate The Dentist",
+          "gapAfter": true
+        },
+        {
+          "text": "I love coffee,"
+        },
+        {
+          "text": "I love tea."
+        },
+        {
+          "text": "I hate the dentist"
+        },
+        {
+          "text": "and the dentist hates me.",
+          "gapAfter": true
+        },
+        {
+          "text": "Mice Are Nice",
+          "gapAfter": true
+        },
+        {
+          "text": "I think mice"
+        },
+        {
+          "text": "are very nice,"
+        },
+        {
+          "text": "Mice are nice."
+        },
+        {
+          "text": "Mice are furry,"
+        },
+        {
+          "text": "Mice are often"
+        },
+        {
+          "text": "in a hurry,"
+        },
+        {
+          "text": "I don't really want to be one,"
+        },
+        {
+          "text": "but I'm happy when I see one.",
+          "gapAfter": true
+        },
+        {
+          "text": "Cats Love to Sleep",
+          "gapAfter": true
+        },
+        {
+          "text": "Cats love to sleep in the sunshine."
+        },
+        {
+          "text": "Cats love to sleep in the shade."
+        },
+        {
+          "text": "But my cat sleeps in the middle of my bed,"
+        },
+        {
+          "text": "on the blankets,"
+        },
+        {
+          "text": "when the bed's not made,"
+        }
+      ],
+      "sentences": [
+        "I love ___.",
+        "I hate ___.",
+        "Cats love to sleep."
+      ],
+      "sentenceAudio": [
+        "assets/audio/sent_four_short_poems_1.mp3",
+        "assets/audio/sent_four_short_poems_2.mp3",
+        "assets/audio/sent_four_short_poems_3.mp3"
+      ],
+      "grammar": {
+        "title": "love ↔ hate · love to ~",
+        "lines": [
+          "love 아주 좋아해요 ↔ hate 아주 싫어해요",
+          "love to ~ = ~하는 걸 좋아해요"
+        ]
+      },
+      "doIt": {
+        "type": "cards",
+        "cards": [
+          {
+            "kind": "choice",
+            "id": "love-hate",
+            "title": "Read & Choose · love? hate?",
+            "hint": "시를 떠올리며 알맞은 말을 골라 보세요.",
+            "questions": [
+              {
+                "q": "시: I love coffee, I love tea. → coffee 와 tea 를 ___ .",
+                "opts": [
+                  "love",
+                  "hate"
+                ],
+                "answer": "love"
+              },
+              {
+                "q": "시: I hate the dentist and the dentist ___ me.",
+                "opts": [
+                  "hates",
+                  "loves"
+                ],
+                "answer": "hates"
+              },
+              {
+                "q": "시: Cats ___ to sleep in the sunshine.",
+                "opts": [
+                  "love",
+                  "hate"
+                ],
+                "answer": "love"
+              },
+              {
+                "q": "love to ~ = ?",
+                "opts": [
+                  "~하는 걸 좋아해요",
+                  "~하는 걸 싫어해요"
+                ],
+                "answer": "~하는 걸 좋아해요"
+              },
+              {
+                "q": "hate = ?",
+                "opts": [
+                  "아주 싫어해요",
+                  "아주 좋아해요"
+                ],
+                "answer": "아주 싫어해요"
+              }
+            ]
+          },
+          {
+            "kind": "order",
+            "id": "order",
+            "title": "시 순서 맞추기 · I Hate The Dentist",
+            "hint": "시의 줄을 순서대로 눌러 보세요.",
+            "answer": [
+              "I love coffee,",
+              "I love tea.",
+              "I hate the dentist",
+              "and the dentist hates me."
+            ]
+          },
+          {
+            "kind": "trace",
+            "id": "draw",
+            "title": "내 시 쓰기 · 따라 쓰기",
+            "hint": "문장을 골라 따라 쓰고 나만의 짧은 시도 써 보세요.",
+            "words": [
+              "I love ___.",
+              "I hate ___.",
+              "Cats love to sleep."
+            ],
+            "free": "자유 그리기"
+          }
+        ]
+      }
+    },
+    {
+      "id": "you-did-it-again",
+      "kind": "CHANT",
+      "badge": "CHANT 40",
+      "title": "You Did It Again!",
+      "topic": "한 일과 사과 · did / broke / I'm sorry.",
+      "page": "Book 2 · p.76–79",
+      "accent": "#E11D48",
+      "audio": "assets/audio/you-did-it-again.mp3",
+      "look": "assets/img/look-you-did-it-again.webp",
+      "lookAlt": "You Did It Again! 활동지: 접시를 깨뜨린 장면과 What did she do? 질문, 강아지와 고양이 4컷 그림",
+      "lookCaption": "그림을 보며 노래 내용을 떠올려요",
+      "singCaption": "가사를 보며 신나게 노래해요",
+      "words": [
+        {
+          "imgs": [
+            "assets/img/chip-you-did-it-again-1.webp"
+          ],
+          "label": "You did it again!"
+        },
+        {
+          "imgs": [
+            "assets/img/chip-you-did-it-again-2.webp"
+          ],
+          "label": "I'm sorry."
+        },
+        {
+          "imgs": [
+            "assets/img/chip-you-did-it-again-3.webp"
+          ],
+          "label": "You broke it!"
+        }
+      ],
+      "lyrics": [
+        {
+          "text": "You did it again!"
+        },
+        {
+          "text": "What did I do?",
+          "echo": true
+        },
+        {
+          "text": "You did it again!"
+        },
+        {
+          "text": "What did I do?",
+          "echo": true
+        },
+        {
+          "text": "I told you not to do it,"
+        },
+        {
+          "text": "and you did it again!"
+        },
+        {
+          "text": "I'm sorry.",
+          "echo": true
+        },
+        {
+          "text": "I'm sorry.",
+          "echo": true,
+          "gapAfter": true
+        },
+        {
+          "text": "You broke it!"
+        },
+        {
+          "text": "What did I break?",
+          "echo": true
+        },
+        {
+          "text": "You took it!"
+        },
+        {
+          "text": "What did I take?",
+          "echo": true
+        },
+        {
+          "text": "You lost it!"
+        },
+        {
+          "text": "What did I lose?",
+          "echo": true,
+          "gapAfter": true
+        },
+        {
+          "text": "You chose it!"
+        },
+        {
+          "text": "What did I choose?",
+          "echo": true
+        },
+        {
+          "text": "I told you not to do it,"
+        },
+        {
+          "text": "and you did it again!"
+        },
+        {
+          "text": "I'm sorry.",
+          "echo": true
+        },
+        {
+          "text": "I'm sorry.",
+          "echo": true,
+          "gapAfter": true
+        },
+        {
+          "text": "You wore it!"
+        },
+        {
+          "text": "What did I wear?",
+          "echo": true
+        },
+        {
+          "text": "You tore it!"
+        },
+        {
+          "text": "What did I tear?",
+          "echo": true
+        },
+        {
+          "text": "I told you not to do it,"
+        },
+        {
+          "text": "and you did it again!"
+        },
+        {
+          "text": "I'm sorry.",
+          "echo": true
+        },
+        {
+          "text": "I'm sorry.",
+          "echo": true
+        }
+      ],
+      "sentences": [
+        "You did it again!",
+        "What did I do?",
+        "I'm sorry."
+      ],
+      "sentenceAudio": [
+        "assets/audio/sent_you_did_it_again_1.mp3",
+        "assets/audio/sent_you_did_it_again_2.mp3",
+        "assets/audio/sent_you_did_it_again_3.mp3"
+      ],
+      "grammar": {
+        "title": "과거형 do→did · break→broke · take→took",
+        "lines": [
+          "이미 한 일 (과거형)",
+          "do → did · break → broke · take → took",
+          "lose → lost · wear → wore · tear → tore"
+        ]
+      },
+      "doIt": {
+        "type": "cards",
+        "cards": [
+          {
+            "kind": "match",
+            "id": "past-match",
+            "title": "Read & Match · 현재형과 과거형",
+            "hint": "현재형과 과거형을 차례대로 눌러 이어요.",
+            "pairs": [
+              {
+                "left": "do",
+                "right": "did"
+              },
+              {
+                "left": "break",
+                "right": "broke"
+              },
+              {
+                "left": "take",
+                "right": "took"
+              },
+              {
+                "left": "lose",
+                "right": "lost"
+              },
+              {
+                "left": "wear",
+                "right": "wore"
+              },
+              {
+                "left": "tear",
+                "right": "tore"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "id": "again-quiz",
+            "title": "What did I do?",
+            "hint": "알맞은 말을 골라 보세요.",
+            "questions": [
+              {
+                "q": "break → ? (과거형)",
+                "opts": [
+                  "broke",
+                  "breaked",
+                  "broken"
+                ],
+                "answer": "broke"
+              },
+              {
+                "q": "do → ? (과거형)",
+                "opts": [
+                  "did",
+                  "doed",
+                  "done"
+                ],
+                "answer": "did"
+              },
+              {
+                "q": "take → ? (과거형)",
+                "opts": [
+                  "took",
+                  "taked",
+                  "taken"
+                ],
+                "answer": "took"
+              },
+              {
+                "q": "lose → ? (과거형)",
+                "opts": [
+                  "lost",
+                  "losed",
+                  "lose"
+                ],
+                "answer": "lost"
+              },
+              {
+                "q": "What did I ___? (뭘 했어?)",
+                "opts": [
+                  "do",
+                  "did",
+                  "does"
+                ],
+                "answer": "do"
+              },
+              {
+                "q": "I'm sorry. 의 뜻은?",
+                "opts": [
+                  "미안해.",
+                  "고마워."
+                ],
+                "answer": "미안해."
+              }
+            ]
+          },
+          {
+            "kind": "trace",
+            "id": "draw",
+            "title": "Let's Draw! 따라 쓰기",
+            "hint": "오늘의 문장을 골라 따라 쓰고 사과하는 장면도 그려 보세요.",
+            "words": [
+              "You did it again!",
+              "What did I do?",
+              "I'm sorry."
+            ],
+            "free": "자유 그리기"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gus-always-takes-the-bus",
+      "kind": "CHANT",
+      "badge": "CHANT 41",
+      "title": "Gus Always Takes the Bus",
+      "topic": "항상 · always / Why? Because ~",
+      "page": "Book 2 · p.80–83",
+      "accent": "#0D9488",
+      "audio": "assets/audio/gus-always-takes-the-bus.mp3",
+      "look": "assets/img/look-gus-always-takes-the-bus.webp",
+      "lookAlt": "Gus Always Takes the Bus 활동지: 버스·오토바이·비행기·자동차·자전거·배 그림과 빈칸 문제",
+      "lookCaption": "그림을 보며 노래 내용을 떠올려요",
+      "singCaption": "가사를 보며 신나게 노래해요",
+      "words": [
+        {
+          "imgs": [
+            "assets/img/chip-gus-always-takes-the-bus-1.webp"
+          ],
+          "label": "Gus - the bus"
+        },
+        {
+          "imgs": [
+            "assets/img/chip-gus-always-takes-the-bus-2.webp"
+          ],
+          "label": "Elaine - the plane"
+        },
+        {
+          "imgs": [
+            "assets/img/chip-gus-always-takes-the-bus-3.webp"
+          ],
+          "label": "Jane - the train"
+        },
+        {
+          "imgs": [
+            "assets/img/chip-gus-always-takes-the-bus-4.webp"
+          ],
+          "label": "Mike - his bike"
+        }
+      ],
+      "lyrics": [
+        {
+          "text": "Gus always takes the bus."
+        },
+        {
+          "text": "Why?",
+          "echo": true
+        },
+        {
+          "text": "Gus always takes the bus."
+        },
+        {
+          "text": "Why?",
+          "echo": true
+        },
+        {
+          "text": "Why does he take the bus?",
+          "echo": true
+        },
+        {
+          "text": "Because he loves it."
+        },
+        {
+          "text": "He loves it.",
+          "echo": true
+        },
+        {
+          "text": "Elaine always takes the plane."
+        },
+        {
+          "text": "Why?",
+          "echo": true
+        },
+        {
+          "text": "Elaine always takes the plane."
+        },
+        {
+          "text": "Why?",
+          "echo": true
+        },
+        {
+          "text": "Why does she take the plane?",
+          "echo": true
+        },
+        {
+          "text": "Because she likes it."
+        },
+        {
+          "text": "She likes it.",
+          "echo": true
+        },
+        {
+          "text": "Jane never takes the train."
+        },
+        {
+          "text": "Why not?",
+          "echo": true
+        },
+        {
+          "text": "Jane never takes the train."
+        },
+        {
+          "text": "Why not?",
+          "echo": true
+        },
+        {
+          "text": "Why doesn't she take the train?",
+          "echo": true
+        },
+        {
+          "text": "Because she hates it."
+        },
+        {
+          "text": "She hates it.",
+          "echo": true
+        },
+        {
+          "text": "Mike always rides his bike."
+        },
+        {
+          "text": "Why?",
+          "echo": true
+        },
+        {
+          "text": "Mike always rides his bike."
+        },
+        {
+          "text": "Why?",
+          "echo": true
+        },
+        {
+          "text": "Why does he ride his bike?",
+          "echo": true
+        },
+        {
+          "text": "Because he loves it."
+        },
+        {
+          "text": "He loves it.",
+          "echo": true
+        }
+      ],
+      "sentences": [
+        "Gus always takes the bus.",
+        "Why?",
+        "Because he loves it."
+      ],
+      "sentenceAudio": [
+        "assets/audio/sent_gus_always_takes_the_bus_1.mp3",
+        "assets/audio/sent_gus_always_takes_the_bus_2.mp3",
+        "assets/audio/sent_gus_always_takes_the_bus_3.mp3"
+      ],
+      "grammar": {
+        "title": "always · takes (3인칭 단수) · Why? Because",
+        "lines": [
+          "always 항상 ↔ never 절대 안",
+          "he, she → takes (s를 붙여요!)",
+          "Why? → Because ~"
+        ]
+      },
+      "doIt": {
+        "type": "cards",
+        "cards": [
+          {
+            "kind": "match",
+            "id": "rhyme-match",
+            "title": "Read & Match · 이름과 탈것",
+            "hint": "끝소리가 비슷한 이름과 탈것을 차례대로 눌러 이어요.",
+            "pairs": [
+              {
+                "left": "Gus",
+                "right": "bus"
+              },
+              {
+                "left": "Elaine",
+                "right": "plane"
+              },
+              {
+                "left": "Jane",
+                "right": "train"
+              },
+              {
+                "left": "Mike",
+                "right": "bike"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "id": "gus-quiz",
+            "title": "always? takes? Because?",
+            "hint": "알맞은 말을 골라 보세요.",
+            "questions": [
+              {
+                "q": "Gus always ___ the bus.",
+                "opts": [
+                  "takes",
+                  "take",
+                  "taking"
+                ],
+                "answer": "takes"
+              },
+              {
+                "q": "Elaine always ___ the plane.",
+                "opts": [
+                  "takes",
+                  "take",
+                  "taking"
+                ],
+                "answer": "takes"
+              },
+              {
+                "q": "___? → Because he loves it.",
+                "opts": [
+                  "Why",
+                  "Where",
+                  "Who"
+                ],
+                "answer": "Why"
+              },
+              {
+                "q": "always 의 반대말은?",
+                "opts": [
+                  "never",
+                  "sometimes",
+                  "often"
+                ],
+                "answer": "never"
+              },
+              {
+                "q": "Jane never takes the train. → Because she ___ it.",
+                "opts": [
+                  "hates",
+                  "loves"
+                ],
+                "answer": "hates"
+              },
+              {
+                "q": "Why does he take the bus?",
+                "opts": [
+                  "Because he loves it.",
+                  "Because he hates it."
+                ],
+                "answer": "Because he loves it."
+              }
+            ]
+          },
+          {
+            "kind": "trace",
+            "id": "draw",
+            "title": "Let's Draw! 따라 쓰기",
+            "hint": "오늘의 문장을 골라 따라 쓰고 좋아하는 탈것도 그려 보세요.",
+            "words": [
+              "Gus always takes the bus.",
+              "Why?",
+              "Because he loves it."
+            ],
+            "free": "자유 그리기"
+          }
+        ]
+      }
     }
   ]
 };
