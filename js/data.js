@@ -2574,6 +2574,1206 @@ window.JAZZ_DATA = {
           }
         ]
       }
+    },
+    {
+      "id": "i-saw-a-little-beetle-in-the-kitchen-sink",
+      "kind": "CHANT",
+      "badge": "CHANT 32",
+      "title": "I Saw a Little Beetle in the Kitchen Sink",
+      "topic": "장소 말하기 · saw / in · on · near",
+      "page": "Book 2 · p.44–47",
+      "accent": "#16A34A",
+      "audio": "assets/audio/i-saw-a-little-beetle-in-the-kitchen-sink.mp3",
+      "look": "assets/img/look-i-saw-a-little-beetle-in-the-kitchen-sink.webp",
+      "lookAlt": "I Saw a Little Beetle in the Kitchen Sink 활동지: 'Circle the hidden beetles.' 나뭇잎 사이에 숨은 벌레와 양 그림",
+      "lookCaption": "그림을 보며 노래 내용을 떠올려요",
+      "singCaption": "가사를 보며 신나게 노래해요",
+      "words": [
+        {
+          "imgs": [
+            "assets/img/chip-i-saw-a-little-beetle-in-the-kitchen-sink-1.webp"
+          ],
+          "label": "a little beetle"
+        },
+        {
+          "imgs": [
+            "assets/img/chip-i-saw-a-little-beetle-in-the-kitchen-sink-2.webp",
+            "assets/img/chip-i-saw-a-little-beetle-in-the-kitchen-sink-3.webp"
+          ],
+          "label": "the kitchen sink"
+        },
+        {
+          "imgs": [
+            "assets/img/chip-i-saw-a-little-beetle-in-the-kitchen-sink-4.webp"
+          ],
+          "label": "the windowpane"
+        }
+      ],
+      "lyrics": [
+        {
+          "text": "I saw a little beetle in the kitchen sink."
+        },
+        {
+          "text": "I saw his baby brother on the floor."
+        },
+        {
+          "text": "I saw his great big father near the windowpane."
+        },
+        {
+          "text": "I hope I don't see them anymore.",
+          "gapAfter": true
+        },
+        {
+          "text": "I saw a little beetle in the kitchen sink."
+        },
+        {
+          "text": "He was playing with his brother."
+        },
+        {
+          "text": "I looked at him."
+        },
+        {
+          "text": "He looked at me."
+        },
+        {
+          "text": "We were both scared of each other."
+        }
+      ],
+      "sentences": [
+        "I saw a little beetle in the kitchen sink."
+      ],
+      "sentenceAudio": [
+        "assets/audio/sent_i_saw_a_little_beetle_in_the_kitchen_sink_1.mp3"
+      ],
+      "grammar": {
+        "title": "see → saw · in / on / near",
+        "lines": [
+          "see(보다) → saw(봤다)",
+          "look → looked",
+          "in the sink / on the floor (어디에서?)"
+        ]
+      },
+      "doIt": {
+        "type": "cards",
+        "cards": [
+          {
+            "kind": "fill",
+            "id": "place-fill",
+            "title": "Read & Write · in, on, near",
+            "hint": "우리말 단서를 보고 in, on, near를 써요. 보기는 여러 번 써도 좋아요.",
+            "bank": [
+              "in",
+              "on",
+              "near"
+            ],
+            "items": [
+              {
+                "before": "",
+                "after": " the sink  (싱크대 안에)",
+                "answer": "in"
+              },
+              {
+                "before": "",
+                "after": " the floor  (바닥 위에)",
+                "answer": "on"
+              },
+              {
+                "before": "",
+                "after": " the window  (창문 가까이에)",
+                "answer": "near"
+              },
+              {
+                "before": "",
+                "after": " the table  (탁자 위에)",
+                "answer": "on"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "id": "beetle-quiz",
+            "title": "saw? looked?",
+            "hint": "알맞은 말을 골라 보세요.",
+            "questions": [
+              {
+                "q": "see(보다) → ? (봤다)",
+                "opts": [
+                  "saw",
+                  "seed",
+                  "seen"
+                ],
+                "answer": "saw"
+              },
+              {
+                "q": "look → ? (봤다)",
+                "opts": [
+                  "looked",
+                  "looks",
+                  "look"
+                ],
+                "answer": "looked"
+              },
+              {
+                "q": "싱크대 안에 → ___ the sink",
+                "opts": [
+                  "in",
+                  "on",
+                  "near"
+                ],
+                "answer": "in"
+              },
+              {
+                "q": "바닥 위에 → ___ the floor",
+                "opts": [
+                  "on",
+                  "in",
+                  "near"
+                ],
+                "answer": "on"
+              },
+              {
+                "q": "창문 가까이에 → ___ the window",
+                "opts": [
+                  "near",
+                  "in",
+                  "on"
+                ],
+                "answer": "near"
+              }
+            ]
+          },
+          {
+            "kind": "trace",
+            "id": "draw",
+            "title": "Let's Draw! 따라 쓰기",
+            "hint": "오늘의 문장을 골라 따라 쓰고 작은 벌레가 있는 장면도 그려 보세요.",
+            "words": [
+              "I saw a little beetle in the kitchen sink.",
+              "I looked at him.",
+              "We were both scared of each other."
+            ],
+            "free": "자유 그리기"
+          }
+        ]
+      }
+    },
+    {
+      "id": "when-i-was-one",
+      "kind": "CHANT",
+      "badge": "CHANT 33",
+      "title": "When I Was One",
+      "topic": "어릴 때 · When I was ~ / What did you do?",
+      "page": "Book 2 · p.48–51",
+      "accent": "#C026D3",
+      "audio": "assets/audio/when-i-was-one.mp3",
+      "look": "assets/img/look-when-i-was-one.webp",
+      "lookAlt": "When I Was One 활동지: 책·공·장난감·사탕 등 여러 사물의 개수와 문장",
+      "lookCaption": "그림을 보며 노래 내용을 떠올려요",
+      "singCaption": "가사를 보며 신나게 노래해요",
+      "words": [
+        {
+          "imgs": [
+            "assets/img/chip-when-i-was-one-1.webp"
+          ],
+          "label": "When I was one"
+        },
+        {
+          "imgs": [
+            "assets/img/chip-when-i-was-one-2.webp"
+          ],
+          "label": "learned to ski"
+        },
+        {
+          "imgs": [
+            "assets/img/chip-when-i-was-one-3.webp"
+          ],
+          "label": "learned to drive"
+        }
+      ],
+      "lyrics": [
+        {
+          "text": "When I was one"
+        },
+        {
+          "text": "it wasn't much fun."
+        },
+        {
+          "text": "What did you do",
+          "echo": true
+        },
+        {
+          "text": "when you were two?",
+          "echo": true,
+          "gapAfter": true
+        },
+        {
+          "text": "When I was two"
+        },
+        {
+          "text": "I learned to ski,"
+        },
+        {
+          "text": "What did you do",
+          "echo": true
+        },
+        {
+          "text": "when you were three?",
+          "echo": true,
+          "gapAfter": true
+        },
+        {
+          "text": "When I was three"
+        },
+        {
+          "text": "it was a bore."
+        },
+        {
+          "text": "What did you do",
+          "echo": true
+        },
+        {
+          "text": "when you were four?",
+          "echo": true,
+          "gapAfter": true
+        },
+        {
+          "text": "When I was four"
+        },
+        {
+          "text": "I learned to drive."
+        },
+        {
+          "text": "What did you do",
+          "echo": true
+        },
+        {
+          "text": "when you were five?",
+          "echo": true,
+          "gapAfter": true
+        },
+        {
+          "text": "When I was five"
+        },
+        {
+          "text": "I played with sticks."
+        },
+        {
+          "text": "What did you do",
+          "echo": true
+        },
+        {
+          "text": "when you were six?",
+          "echo": true,
+          "gapAfter": true
+        },
+        {
+          "text": "When I was six"
+        },
+        {
+          "text": "it was really heaven."
+        },
+        {
+          "text": "What did you do",
+          "echo": true
+        },
+        {
+          "text": "when you were seven?",
+          "echo": true,
+          "gapAfter": true
+        },
+        {
+          "text": "When I was seven"
+        },
+        {
+          "text": "I learned to skate."
+        },
+        {
+          "text": "What did you do",
+          "echo": true
+        },
+        {
+          "text": "when you were eight?",
+          "echo": true,
+          "gapAfter": true
+        },
+        {
+          "text": "When I was eight"
+        },
+        {
+          "text": "it was really great,"
+        },
+        {
+          "text": "but when I was one"
+        },
+        {
+          "text": "it wasn't much fun."
+        }
+      ],
+      "sentences": [
+        "When I was one,",
+        "What did you do when you were two?"
+      ],
+      "sentenceAudio": [
+        "assets/audio/sent_when_i_was_one_1.mp3",
+        "assets/audio/sent_when_i_was_one_2.mp3"
+      ],
+      "grammar": {
+        "title": "When I was ~ · What did you do?",
+        "lines": [
+          "When I was ~ = 내가 ~살이었을 때",
+          "What did you do? = 무엇을 했어?",
+          "learn → learned (배웠다)"
+        ]
+      },
+      "doIt": {
+        "type": "cards",
+        "cards": [
+          {
+            "kind": "match",
+            "id": "number-match",
+            "title": "Read & Match · 숫자와 영어",
+            "hint": "숫자와 영어 표현을 차례대로 눌러 이어요.",
+            "pairs": [
+              {
+                "left": "1",
+                "right": "one"
+              },
+              {
+                "left": "2",
+                "right": "two"
+              },
+              {
+                "left": "3",
+                "right": "three"
+              },
+              {
+                "left": "4",
+                "right": "four"
+              },
+              {
+                "left": "5",
+                "right": "five"
+              },
+              {
+                "left": "6",
+                "right": "six"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "id": "was-quiz",
+            "title": "When I was ___",
+            "hint": "알맞은 말을 골라 보세요.",
+            "questions": [
+              {
+                "q": "When I was ~ = ?",
+                "opts": [
+                  "내가 ~살이었을 때",
+                  "내가 ~에 있을 때"
+                ],
+                "answer": "내가 ~살이었을 때"
+              },
+              {
+                "q": "What did you do? = ?",
+                "opts": [
+                  "무엇을 했어?",
+                  "어디에 있었어?"
+                ],
+                "answer": "무엇을 했어?"
+              },
+              {
+                "q": "learn(배우다) → ? (배웠다)",
+                "opts": [
+                  "learned",
+                  "learns",
+                  "learning"
+                ],
+                "answer": "learned"
+              },
+              {
+                "q": "When I was two, I learned to ___ . (스키를 배웠어)",
+                "opts": [
+                  "ski",
+                  "drive",
+                  "skate"
+                ],
+                "answer": "ski"
+              },
+              {
+                "q": "When I was eight, it was really ___ . (정말 멋졌어)",
+                "opts": [
+                  "great",
+                  "bore",
+                  "fun"
+                ],
+                "answer": "great"
+              }
+            ]
+          },
+          {
+            "kind": "trace",
+            "id": "draw",
+            "title": "Let's Draw! 따라 쓰기",
+            "hint": "오늘의 문장을 골라 따라 쓰고 어릴 때 배운 일도 그려 보세요.",
+            "words": [
+              "When I was one,",
+              "What did you do when you were two?",
+              "I learned to ski."
+            ],
+            "free": "자유 그리기"
+          }
+        ]
+      }
+    },
+    {
+      "id": "grandmas-going-to-the-grocery-store",
+      "kind": "SONG",
+      "badge": "SONG 34",
+      "title": "Grandma's Going to the Grocery Store",
+      "topic": "물건 세기 · a loaf of / a bottle of / a bag of",
+      "page": "Book 2 · p.52–55",
+      "accent": "#B45309",
+      "audio": "assets/audio/grandmas-going-to-the-grocery-store.mp3",
+      "look": "assets/img/look-grandmas-going-to-the-grocery-store.webp",
+      "lookAlt": "Grandma's Going to the Grocery Store 활동지: 가게 앞 할머니와 Who's going? Where's she going? 질문",
+      "lookCaption": "그림을 보며 노래 내용을 떠올려요",
+      "singCaption": "가사를 보며 신나게 노래해요",
+      "words": [
+        {
+          "imgs": [
+            "assets/img/chip-grandmas-going-to-the-grocery-store-1.webp"
+          ],
+          "label": "the grocery store"
+        },
+        {
+          "imgs": [
+            "assets/img/chip-grandmas-going-to-the-grocery-store-2.webp",
+            "assets/img/chip-grandmas-going-to-the-grocery-store-3.webp"
+          ],
+          "label": "bread and milk"
+        },
+        {
+          "imgs": [
+            "assets/img/chip-grandmas-going-to-the-grocery-store-4.webp"
+          ],
+          "label": "cookies"
+        }
+      ],
+      "lyrics": [
+        {
+          "text": "Grandma's going to the grocery store."
+        },
+        {
+          "text": "One, two, three, four."
+        },
+        {
+          "text": "Grandma's going to the grocery store."
+        },
+        {
+          "text": "One, two, three, four."
+        },
+        {
+          "text": "Who's going?"
+        },
+        {
+          "text": "Grandma's going."
+        },
+        {
+          "text": "Who's going?"
+        },
+        {
+          "text": "Grandma's going."
+        },
+        {
+          "text": "Where's she going?"
+        },
+        {
+          "text": "To the grocery store."
+        },
+        {
+          "text": "One, two, three, four."
+        },
+        {
+          "text": "When's she going?"
+        },
+        {
+          "text": "At a quarter after four."
+        },
+        {
+          "text": "One, two, three, four."
+        },
+        {
+          "text": "What's she going to buy at the grocery store?"
+        },
+        {
+          "text": "One, two, three, four."
+        },
+        {
+          "text": "What's she going to buy at the grocery store?"
+        },
+        {
+          "text": "One, two, three, four."
+        },
+        {
+          "text": "A loaf of bread,"
+        },
+        {
+          "text": "a bottle of milk,"
+        },
+        {
+          "text": "a big bag of cookies"
+        },
+        {
+          "text": "and a little can of peas,"
+        },
+        {
+          "text": "A loaf of bread,"
+        },
+        {
+          "text": "a bottle of milk,"
+        },
+        {
+          "text": "a big bag of cookies"
+        },
+        {
+          "text": "and a little can of peas."
+        },
+        {
+          "text": "Grandma's going to the grocery store,"
+        },
+        {
+          "text": "One, two, three, four."
+        },
+        {
+          "text": "Grandma's going to the grocery store."
+        },
+        {
+          "text": "One, two, three, four,"
+        }
+      ],
+      "sentences": [
+        "Who's going?",
+        "Where's she going?",
+        "What's she going to buy?"
+      ],
+      "sentenceAudio": [
+        "assets/audio/sent_grandmas_going_to_the_grocery_store_1.mp3",
+        "assets/audio/sent_grandmas_going_to_the_grocery_store_2.mp3",
+        "assets/audio/sent_grandmas_going_to_the_grocery_store_3.mp3"
+      ],
+      "grammar": {
+        "title": "a loaf of · a bottle of · a bag of",
+        "lines": [
+          "Who 누가 · Where 어디 · When 언제 · What 무엇",
+          "세는 말: a loaf of bread · a bottle of milk",
+          "a bag of cookies · a can of peas"
+        ]
+      },
+      "doIt": {
+        "type": "cards",
+        "cards": [
+          {
+            "kind": "match",
+            "id": "grocery-match",
+            "title": "Read & Match · 자연스러운 짝",
+            "hint": "자연스러운 짝을 찾아 차례대로 눌러 이어요.",
+            "pairs": [
+              {
+                "left": "a loaf of",
+                "right": "bread"
+              },
+              {
+                "left": "a bottle of",
+                "right": "milk"
+              },
+              {
+                "left": "a bag of",
+                "right": "cookies"
+              },
+              {
+                "left": "a can of",
+                "right": "peas"
+              },
+              {
+                "left": "a piece of",
+                "right": "cake"
+              },
+              {
+                "left": "a glass of",
+                "right": "water"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "id": "grocery-quiz",
+            "title": "Who? Where? When? What?",
+            "hint": "알맞은 말을 골라 보세요.",
+            "questions": [
+              {
+                "q": "___ going? → Grandma's going.",
+                "opts": [
+                  "Who's",
+                  "Where's",
+                  "What's"
+                ],
+                "answer": "Who's"
+              },
+              {
+                "q": "___ she going? → To the grocery store.",
+                "opts": [
+                  "Where's",
+                  "Who's",
+                  "When's"
+                ],
+                "answer": "Where's"
+              },
+              {
+                "q": "___ she going? → At a quarter after four.",
+                "opts": [
+                  "When's",
+                  "Where's",
+                  "What's"
+                ],
+                "answer": "When's"
+              },
+              {
+                "q": "a loaf of ___",
+                "opts": [
+                  "bread",
+                  "milk",
+                  "cookies"
+                ],
+                "answer": "bread"
+              },
+              {
+                "q": "a bottle of ___",
+                "opts": [
+                  "milk",
+                  "bread",
+                  "peas"
+                ],
+                "answer": "milk"
+              },
+              {
+                "q": "a can of ___",
+                "opts": [
+                  "peas",
+                  "cookies",
+                  "water"
+                ],
+                "answer": "peas"
+              }
+            ]
+          },
+          {
+            "kind": "trace",
+            "id": "draw",
+            "title": "Let's Draw! 따라 쓰기",
+            "hint": "오늘의 문장을 골라 따라 쓰고 사고 싶은 물건 세 가지도 그려 보세요.",
+            "words": [
+              "Who's going?",
+              "Where's she going?",
+              "What's she going to buy?"
+            ],
+            "free": "자유 그리기"
+          }
+        ]
+      }
+    },
+    {
+      "id": "shoes-and-socks",
+      "kind": "CHANT",
+      "badge": "CHANT 35",
+      "title": "Shoes and Socks",
+      "topic": "무엇을 신어? · What do you wear on your ~?",
+      "page": "Book 2 · p.56–59",
+      "accent": "#0284C7",
+      "audio": "assets/audio/shoes-and-socks.mp3",
+      "look": "assets/img/look-shoes-and-socks.webp",
+      "lookAlt": "Shoes and Socks 활동지: 양말·신발·장갑·모자 그림과 HAT·SHIRT·SOCK·SHOE·GLOVES 알파벳 퍼즐",
+      "lookCaption": "그림을 보며 노래 내용을 떠올려요",
+      "singCaption": "가사를 보며 신나게 노래해요",
+      "words": [
+        {
+          "imgs": [
+            "assets/img/chip-shoes-and-socks-1.webp"
+          ],
+          "label": "on my head"
+        },
+        {
+          "imgs": [
+            "assets/img/chip-shoes-and-socks-2.webp"
+          ],
+          "label": "on my hands"
+        },
+        {
+          "imgs": [
+            "assets/img/chip-shoes-and-socks-3.webp",
+            "assets/img/chip-shoes-and-socks-4.webp"
+          ],
+          "label": "on my feet"
+        }
+      ],
+      "lyrics": [
+        {
+          "text": "What do you wear on your head?"
+        },
+        {
+          "text": "A hat.",
+          "echo": true,
+          "gapAfter": true
+        },
+        {
+          "text": "What do you wear on your hands?"
+        },
+        {
+          "text": "Gloves.",
+          "echo": true,
+          "gapAfter": true
+        },
+        {
+          "text": "What do you wear on your feet?"
+        },
+        {
+          "text": "Socks.",
+          "echo": true
+        },
+        {
+          "text": "Shoes and socks.",
+          "echo": true
+        },
+        {
+          "text": "Shoes and socks.",
+          "echo": true,
+          "gapAfter": true
+        },
+        {
+          "text": "What do you wear when it's cold?"
+        },
+        {
+          "text": "Socks.",
+          "echo": true
+        },
+        {
+          "text": "Shoes and socks.",
+          "echo": true
+        },
+        {
+          "text": "Shoes and socks.",
+          "echo": true,
+          "gapAfter": true
+        },
+        {
+          "text": "What do you wear when it's warm?"
+        },
+        {
+          "text": "Socks.",
+          "echo": true
+        },
+        {
+          "text": "Shoes and socks.",
+          "echo": true
+        },
+        {
+          "text": "Shoes and socks.",
+          "echo": true,
+          "gapAfter": true
+        },
+        {
+          "text": "Where do you wear your hat?"
+        },
+        {
+          "text": "On my head.",
+          "echo": true
+        },
+        {
+          "text": "Where do you wear your gloves?"
+        },
+        {
+          "text": "On my hands.",
+          "echo": true,
+          "gapAfter": true
+        },
+        {
+          "text": "What do you wear on your feet?"
+        },
+        {
+          "text": "Socks.",
+          "echo": true
+        },
+        {
+          "text": "Shoes and socks.",
+          "echo": true
+        },
+        {
+          "text": "Shoes and socks.",
+          "echo": true
+        }
+      ],
+      "sentences": [
+        "What do you wear on your feet?",
+        "Socks. Shoes and socks."
+      ],
+      "sentenceAudio": [
+        "assets/audio/sent_shoes_and_socks_1.mp3",
+        "assets/audio/sent_shoes_and_socks_2.mp3"
+      ],
+      "grammar": {
+        "title": "What do you wear on your ~?",
+        "lines": [
+          "What do you wear on your ~? = ~에 무엇을 입어(신어/써)?",
+          "on your head · on your hands · on your feet"
+        ]
+      },
+      "doIt": {
+        "type": "cards",
+        "cards": [
+          {
+            "kind": "sort",
+            "id": "wear-sort",
+            "title": "Read & Write · head, hands, feet",
+            "hint": "head, hands, feet 중에서 어디에 쓰는지 알맞은 칸을 눌러 보세요.",
+            "columns": [
+              "head",
+              "hands",
+              "feet"
+            ],
+            "items": [
+              {
+                "label": "a hat  →  on my",
+                "answer": "head"
+              },
+              {
+                "label": "a cap  →  on my",
+                "answer": "head"
+              },
+              {
+                "label": "gloves  →  on my",
+                "answer": "hands"
+              },
+              {
+                "label": "socks  →  on my",
+                "answer": "feet"
+              },
+              {
+                "label": "shoes  →  on my",
+                "answer": "feet"
+              },
+              {
+                "label": "boots  →  on my",
+                "answer": "feet"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "id": "wear-quiz",
+            "title": "What do you wear on your ___?",
+            "hint": "알맞은 말을 골라 보세요.",
+            "questions": [
+              {
+                "q": "What do you wear on your head?",
+                "opts": [
+                  "A hat.",
+                  "Gloves.",
+                  "Socks."
+                ],
+                "answer": "A hat."
+              },
+              {
+                "q": "What do you wear on your hands?",
+                "opts": [
+                  "Gloves.",
+                  "A hat.",
+                  "Shoes."
+                ],
+                "answer": "Gloves."
+              },
+              {
+                "q": "What do you wear on your feet?",
+                "opts": [
+                  "Socks. Shoes and socks.",
+                  "Gloves.",
+                  "A hat."
+                ],
+                "answer": "Socks. Shoes and socks."
+              },
+              {
+                "q": "on your head = ?",
+                "opts": [
+                  "머리에",
+                  "손에",
+                  "발에"
+                ],
+                "answer": "머리에"
+              },
+              {
+                "q": "on your feet = ?",
+                "opts": [
+                  "발에",
+                  "머리에",
+                  "손에"
+                ],
+                "answer": "발에"
+              }
+            ]
+          },
+          {
+            "kind": "trace",
+            "id": "draw",
+            "title": "Let's Draw! 따라 쓰기",
+            "hint": "오늘의 문장을 골라 따라 쓰고 외출할 때 입고 싶은 옷차림도 그려 보세요.",
+            "words": [
+              "What do you wear on your feet?",
+              "Socks. Shoes and socks.",
+              "What do you wear on your head?"
+            ],
+            "free": "자유 그리기"
+          }
+        ]
+      }
+    },
+    {
+      "id": "i-asked-my-father",
+      "kind": "CHANT",
+      "badge": "CHANT 36",
+      "title": "I Asked My Father",
+      "topic": "과거형 · asked / said",
+      "page": "Book 2 · p.60–63",
+      "accent": "#BE123C",
+      "audio": "assets/audio/i-asked-my-father.mp3",
+      "look": "assets/img/look-i-asked-my-father.webp",
+      "lookAlt": "I Asked My Father 활동지: 미로 그림과 help? sure! thank you! good job! Same to you! 문구",
+      "lookCaption": "그림을 보며 노래 내용을 떠올려요",
+      "singCaption": "가사를 보며 신나게 노래해요",
+      "words": [
+        {
+          "imgs": [
+            "assets/img/chip-i-asked-my-father-1.webp"
+          ],
+          "label": "What did he say?"
+        },
+        {
+          "imgs": [
+            "assets/img/chip-i-asked-my-father-2.webp"
+          ],
+          "label": "a dollar and a half"
+        },
+        {
+          "imgs": [
+            "assets/img/chip-i-asked-my-father-3.webp"
+          ],
+          "label": "some lemonade"
+        }
+      ],
+      "lyrics": [
+        {
+          "text": "I asked my father."
+        },
+        {
+          "text": "What did he say?",
+          "echo": true
+        },
+        {
+          "text": "Papa said, “No, no, no.”",
+          "gapAfter": true
+        },
+        {
+          "text": "I asked my mother."
+        },
+        {
+          "text": "What did she say?",
+          "echo": true
+        },
+        {
+          "text": "Mama said, “Yes, yes, yes.”",
+          "gapAfter": true
+        },
+        {
+          "text": "I asked my father for a dollar and a half,"
+        },
+        {
+          "text": "What did he say?",
+          "echo": true
+        },
+        {
+          "text": "No, no.",
+          "gapAfter": true
+        },
+        {
+          "text": "I asked my mother for fifty cents."
+        },
+        {
+          "text": "What did she say?",
+          "echo": true
+        },
+        {
+          "text": "No, no.",
+          "gapAfter": true
+        },
+        {
+          "text": "I asked Mom again."
+        },
+        {
+          "text": "What did she say?",
+          "echo": true
+        },
+        {
+          "text": "My mother said, “Ask your father.”",
+          "gapAfter": true
+        },
+        {
+          "text": "I asked Dad again."
+        },
+        {
+          "text": "What did he say?",
+          "echo": true
+        },
+        {
+          "text": "My father said, “Ask your mother.”",
+          "gapAfter": true
+        },
+        {
+          "text": "I asked my mother for a candy bar."
+        },
+        {
+          "text": "What did she say?",
+          "echo": true
+        },
+        {
+          "text": "No, no.",
+          "gapAfter": true
+        },
+        {
+          "text": "I asked my father for some lemonade."
+        },
+        {
+          "text": "What did he say?",
+          "echo": true
+        },
+        {
+          "text": "Yes, yes."
+        }
+      ],
+      "sentences": [
+        "I asked my father.",
+        "What did he say?",
+        "What did she say?"
+      ],
+      "sentenceAudio": [
+        "assets/audio/sent_i_asked_my_father_1.mp3",
+        "assets/audio/sent_i_asked_my_father_2.mp3",
+        "assets/audio/sent_i_asked_my_father_3.mp3"
+      ],
+      "grammar": {
+        "title": "ask → asked · say → said",
+        "lines": [
+          "ask(묻다) → asked(물었다)",
+          "say(말하다) → said(말했다)",
+          "What did he/she say? = 뭐라고 했어?"
+        ]
+      },
+      "doIt": {
+        "type": "cards",
+        "cards": [
+          {
+            "kind": "match",
+            "id": "past-match",
+            "title": "Read & Match · 현재형과 과거형",
+            "hint": "현재형과 과거형을 차례대로 눌러 이어요.",
+            "pairs": [
+              {
+                "left": "ask",
+                "right": "asked"
+              },
+              {
+                "left": "say",
+                "right": "said"
+              },
+              {
+                "left": "buy",
+                "right": "bought"
+              },
+              {
+                "left": "see",
+                "right": "saw"
+              },
+              {
+                "left": "go",
+                "right": "went"
+              },
+              {
+                "left": "have",
+                "right": "had"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "id": "asked-quiz",
+            "title": "What did he say?",
+            "hint": "알맞은 말을 골라 보세요.",
+            "questions": [
+              {
+                "q": "ask(묻다) → ? (물었다)",
+                "opts": [
+                  "asked",
+                  "asks",
+                  "asking"
+                ],
+                "answer": "asked"
+              },
+              {
+                "q": "say(말하다) → ? (말했다)",
+                "opts": [
+                  "said",
+                  "says",
+                  "sayed"
+                ],
+                "answer": "said"
+              },
+              {
+                "q": "What did he say? = ?",
+                "opts": [
+                  "뭐라고 했어?",
+                  "뭐라고 물었어?"
+                ],
+                "answer": "뭐라고 했어?"
+              },
+              {
+                "q": "아빠가 \"No, no, no.\" 라고 하셨어요. → He said, ___",
+                "opts": [
+                  "\"No, no, no.\"",
+                  "\"Yes, yes, yes.\""
+                ],
+                "answer": "\"No, no, no.\""
+              },
+              {
+                "q": "엄마가 \"Yes, yes, yes.\" 라고 하셨어요. → She said, ___",
+                "opts": [
+                  "\"Yes, yes, yes.\"",
+                  "\"No, no, no.\""
+                ],
+                "answer": "\"Yes, yes, yes.\""
+              }
+            ]
+          },
+          {
+            "kind": "trace",
+            "id": "draw",
+            "title": "Let's Draw! 따라 쓰기",
+            "hint": "오늘의 문장을 골라 따라 쓰고 부탁하는 장면도 그려 보세요.",
+            "words": [
+              "I asked my father.",
+              "What did he say?",
+              "What did she say?"
+            ],
+            "free": "자유 그리기"
+          }
+        ]
+      }
     }
   ]
 };
