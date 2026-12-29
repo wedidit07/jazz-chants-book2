@@ -1112,7 +1112,7 @@
         return '<button type="button" class="' + cls + '" data-action="sort" data-id="' + esc(card.id) + '" data-i="' + idx + '" data-c="' + esc(c) + '"' + (isDone ? ' disabled' : '') + '>' + esc(c) + '</button>';
       }).join('');
       return '<div class="sort-row' + (isDone ? ' done' : '') + '">' +
-        (it.img ? '<span class="sort-img"><img src="' + it.img + '" alt="" loading="lazy"></span>' : '') +
+        '<span class="sort-img">' + (it.img ? '<img src="' + it.img + '" alt="" loading="lazy">' : '') + '</span>' +
         '<span class="sort-label">' + esc(it.label) + '</span>' +
         '<span class="sort-opts">' + btns + '</span>' +
       '</div>';
