@@ -1212,10 +1212,19 @@ svg { flex: none; }
 @media (max-width: 900px) {
   .words-row--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+@media (max-width: 560px) {
+  /* 그림 없는 분류 카드: 좁은 화면에서는 라벨이 글자 단위로 깨지지 않게 줄바꿈 배치 */
+  .sort-col-head { grid-template-columns: minmax(0, 1fr) auto; }
+  .sort-col-head .sort-img { display: none; }
+  .sort-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; }
+  .sort-row .sort-img:empty { display: none; }
+  .sort-label { flex: 1 1 150px; min-width: 0; }
+  .sort-opts { margin-left: auto; }
+}
 @media (max-width: 420px) {
   .match-board { gap: 8px; }
   .match-item { padding: 8px 8px; font-size: 16px; }
-  .sort-col-head, .sort-row { grid-template-columns: 54px minmax(0, 1fr) auto; }
+  .sort-col-head { grid-template-columns: minmax(0, 1fr) auto; }
   .sort-img { width: 48px; height: 48px; }
   .sort-btn { min-width: 58px; padding: 6px 8px; font-size: 14px; }
   .sort-cols b { width: 58px; }
